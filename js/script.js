@@ -1,70 +1,91 @@
-const mensajes = [
+function mostrarInicio() {
 
-"[INFO] Initializing Relationship Controller...",
+    document.getElementById("app").innerHTML = `
+    <section id="boot-screen" class="screen">
 
-"[ OK ] Loading memories...",
+        <div class="panel">
 
-"[ OK ] Loading smiles...",
+            <h1>RELATIONSHIP CONTROLLER</h1>
 
-"[ OK ] Loading hugs...",
+            <p class="version">
+                Project Together v2.0
+            </p>
 
-"[ OK ] Loading PLC Modules...",
+            <div id="terminal-text"></div>
 
-"",
+            <button id="start-btn" class="btn-industrial">
+                ▶️ ENTER CONTROL PANEL
+            </button>
 
-"Searching Engineer...",
+        </div>
 
-"✔️ Eduardo",
+    </section>
+    `;
 
-"",
+    iniciarBoot();
+}
 
-"Alias detected:",
 
-"❤️ Amorcito",
+function iniciarBoot() {
 
-"",
+    const mensajes = [
 
-"System Status:",
+        "[INFO] Initializing Relationship Controller...",
+        "[ OK ] Loading memories...",
+        "[ OK ] Loading smiles...",
+        "[ OK ] Loading hugs...",
+        "[ OK ] Loading PLC Modules...",
+        "",
+        "Searching Engineer...",
+        "✔️ Eduardo",
+        "",
+        "Alias detected:",
+        "❤️ Amorcito",
+        "",
+        "System Status:",
+        "READY"
 
-"READY"
+    ];
 
-];
+    const terminal = document.getElementById("terminal-text");
+    const boton = document.getElementById("start-btn");
 
-const terminal = document.getElementById("terminal-text");
-const boton = document.getElementById("start-btn");
+    let indice = 0;
 
-let indice = 0;
+    function escribirLinea(){
 
-function escribirLinea(){
+        if(indice >= mensajes.length){
 
-    if(indice >= mensajes.length){
-        boton.classList.add("show");
-        return;
+            boton.classList.add("show");
+            return;
+
+        }
+
+        const linea = document.createElement("p");
+
+        linea.textContent = mensajes[indice];
+
+        if(
+            mensajes[indice].includes("✔️") ||
+            mensajes[indice].includes("READY") ||
+            mensajes[indice].includes("[ OK ]")
+        ){
+            linea.classList.add("success");
+        }
+
+        terminal.appendChild(linea);
+
+        indice++;
+
+        setTimeout(escribirLinea,700);
+
     }
 
-    const linea = document.createElement("p");
+    escribirLinea();
 
-    linea.textContent = mensajes[indice];
-
-    if(
-    mensajes[indice].includes("✔️") ||
-    mensajes[indice].includes("READY") ||
-    mensajes[indice].includes("[ OK ]")
-)   {
-    linea.classList.add("success");
-}
-
-    terminal.appendChild(linea);
-
-    indice++;
-
-    setTimeout(escribirLinea,700);
+    boton.addEventListener("click", mostrarDashboard);
 
 }
-
-escribirLinea();
-
-boton.addEventListener("click", mostrarDashboard);
 
 function mostrarDashboard(){
 
@@ -535,7 +556,7 @@ Only for Eduardo ❤️
 
 <br><br>
 
-<button id="finalBtn" class="btn-industrial">FINISH PROJECT →</button>
+<button id="finalBtn" class="btn-industrial"> CHANGELOG →</button>
 </div>
 </section>
 `;
@@ -569,7 +590,186 @@ escribirCarta(texto);
 
 document
 .getElementById("finalBtn")
-.addEventListener("click",mostrarFinal);
+.addEventListener("click",mostrarChangelog);
+
+}
+function mostrarChangelog(){
+
+    document.getElementById("app").innerHTML = `
+
+    <section class="screen">
+
+        <div class="panel">
+
+            <h1>CHANGELOG.md</h1>
+
+            <p class="version">
+                Project Together Updates
+            </p>
+
+            <div class="event">
+
+                <span>Version 3.0 · 01 August 2026</span>
+
+                <h3>[RELEASED]</h3>
+
+                <p><strong>Status:</strong> Released ✅</p>
+
+                <br>
+
+                <h3>❤️ New Memory</h3>
+
+                <p>
+                Este mes conociste a mis amigos. Pasamos una tarde muy agradable entre pláticas, risas y buena compañía. Me hizo muy feliz verte convivir con las personas que son importantes para mí.
+                </p>
+
+                <br>
+
+                <h3>☕ Favorite Moment</h3>
+
+                <p>
+                Aunque solo tengamos una foto de nuestras bebidas, cada vez que la vea recordaré esa tarde. También ame ser parte de la eleccion de tú outfit y que me mandaras tus fotitos posando.
+                </p>
+
+                <br>
+
+                <img src="img/bebidas.jpeg" class="memory-photo">
+
+                <br><br>
+
+                <h3>Release Notes</h3>
+
+                <p>
+
+                + Eduardo met my friends.<br>
+
+                + New memory unlocked.<br>
+
+                + Relationship continues running ❤️
+
+                </p>
+
+            </div>
+
+            <br>
+
+            <div class="event status">
+
+                <span>Version 4.0</span>
+
+                <h3>[PENDING]</h3>
+                <p>01 Septiembre 2026</p>
+
+                <p>Waiting for next adventure...</p>
+
+            </div>
+
+            <div class="event status">
+
+                <span>Version 5.0</span>
+
+                <h3>[PENDING]</h3>
+                <p>01 Octubre 2026</p>
+
+                <p>Waiting for new memories...</p>
+
+            </div>
+
+            <div class="event status">
+
+                <span>Version 6.0</span>
+
+                <h3>[PENDING]</h3>
+                <p>01 Noviembre 2026</p>
+
+                <p>Memory slot available...</p>
+
+            </div>
+            <div class="event status">
+
+                <span>Version 7.0</span>
+
+                <h3>[PENDING]</h3>
+                <p>01 Diciembre 2026</p>
+
+                <p>Preparing new chapter...</p>
+
+            </div>
+            <div class="event status">
+
+                <span>Version 8.0</span>
+
+                <h3>[PENDING]</h3>
+                <p>01 Enero 2027</p>
+
+                <p>Waiting for another smile...</p>
+
+            </div>
+            <div class="event status">
+
+                <span>Version 9.0</span>
+
+                <h3>[PENDING]</h3>
+                <p>01 Febrero 2027</p>
+
+                <p>To be continued...</p>
+
+            </div>
+            <div class="event status">
+
+                <span>Version 10.0</span>
+
+                <h3>[PENDING]</h3>
+                <p>01 Marzo 2027</p>
+
+                <p>Future update pending...</p>
+
+            </div>
+
+            <div class="event status">
+
+                <span>Version 11.0</span>
+
+                <h3>[PENDING]</h3>
+                <p>01 Abril 2027</p>
+
+                <p>One more update to go...</p>
+
+            </div>
+
+            <div class="event status">
+
+                <span>Version 12.0</span>
+
+                <h3>[TARGET]</h3>
+                <p>01 Mayo 2027</p>
+
+                <p>❤️ First Anniversary ❤️</p>
+
+            </div>
+
+            <div class="final-module">
+
+           <p class="end-text">
+            CHANGELOG COMPLETE
+            <br>
+             03 / 12 Versions Installed<br>
+             Every month unlocks a new memory...
+            </p>
+
+         <button id="finalBtn" class="btn-industrial">
+             EXECUTE FINAL PROGRAM →
+        </button>
+
+        </div>
+        </div>
+
+    </section>
+
+    `;
+    document
+    .getElementById("finalBtn")
+    .addEventListener("click", mostrarFinal);
 
 }
 function escribirCarta(texto){
@@ -716,14 +916,31 @@ pero sí sé que quiero seguir programándola contigo."
 
 Con amor,
 
-<b>Nayesita ❤️</b>
+<b>Nayesita❤️</b>
 
-<b>Felices 2 meses amorcito ❤️</b>
+<b>Felices 2 meses amorcito❤️</b>
 
 </p>
+<p>
+</p>
+<br>
+<p>
+Property of 
+</p>
+<p>
+<b>❤️ Nayeli Medina ❤️</b>
+</p>
+</br>
 
+<div class="cpu-control">
+    <br><p>CPU CONTROL</p></br>
+    <button id="restartBtn"
+    class="btn-industrial">
+        RESTART PROGRAM →
+    </button>
 </div>
 
+</div>
 </section>
 
 `;
@@ -731,6 +948,10 @@ Con amor,
 actualizarContador();
 
 setInterval(actualizarContador,1000);
+
+document
+.getElementById("restartBtn")
+.addEventListener("click", reiniciarProyecto);
 
 }
 
@@ -754,3 +975,55 @@ function actualizarContador() {
         `${dias} días ${horas} horas ${minutos} minutos ${segundos} segundos juntos ❤️`;
 
 }
+function reiniciarProyecto(){
+
+    document.getElementById("app").innerHTML = `
+
+    <section class="screen">
+
+        <div class="panel">
+
+            <h1>PROJECT TOGETHER.exe</h1>
+
+            <div id="terminal"></div>
+
+        </div>
+
+    </section>
+
+    `;
+
+    const terminal = document.getElementById("terminal");
+
+    const mensajes = [
+
+        "Stopping CPU...",
+        "Resetting Memory...",
+        "Loading Main OB1...",
+        "Checking DB1...",
+        "Starting Inputs...",
+        "Starting Outputs...",
+        "CPU Status: RUN",
+        "",
+        "Launching Project Together..."
+
+    ];
+
+    mensajes.forEach((mensaje, i)=>{
+
+        setTimeout(()=>{
+
+            terminal.innerHTML += `<p>> ${mensaje}</p>`;
+
+        }, i*700);
+
+    });
+
+    setTimeout(()=>{
+
+        mostrarInicio();
+
+    }, mensajes.length*700 + 500);
+
+}
+mostrarInicio();

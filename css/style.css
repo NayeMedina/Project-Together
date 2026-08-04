@@ -720,3 +720,43 @@ min-height:420px;
         max-width: 100% !important;
     }
 }
+.memory-photo{
+
+    width:100%;
+    max-width:450px;
+
+    display:block;
+
+    margin:20px auto;
+
+    border-radius:10px;
+
+    border:1px solid #3B82F6;
+
+    object-fit:cover;
+
+}
+.final-module{
+    margin-top:40px;
+    text-align:center;
+}
+
+.final-module p{
+    color:#9aa7c5;
+    margin-bottom:18px;
+}
+#terminal{
+
+    margin-top:40px;
+    text-align:left;
+    font-family: "JetBrains Mono", monospace;
+    color:#39ff14;
+    line-height:2;
+
+}
+
+#terminal p{
+
+    margin:0;
+
+}
