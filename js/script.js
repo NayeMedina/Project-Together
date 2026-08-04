@@ -217,6 +217,18 @@ function mostrarTimeline(){
                     </p>
 
                 </div>
+                <div class="event">
+
+                    <span>01 Agosto</span>
+                    <h3>[UPDATE]</h3>
+
+                    <h3>Version 3.0</h3>
+
+                    <p>
+                        Three months completed ❤️
+                    </p>
+
+                </div>
 
             </div>
 
