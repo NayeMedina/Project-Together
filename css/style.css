@@ -760,3 +760,22 @@ min-height:420px;
     margin:0;
 
 }
+
+.favorite-gallery{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.favorite-gallery .memory-photo{
+    width: 30%;
+    min-width: 220px;
+    max-width: 350px;
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 12px;
+}

@@ -250,7 +250,18 @@ function mostrarTimeline(){
                     </p>
 
                 </div>
+                <div class="event">
 
+                    <span>01 Septiembre</span>
+                    <h3>[UPDATE]</h3>
+
+                    <h3>Version 4.0</h3>
+
+                    <p>
+                        Four months completed ❤️
+                    </p>
+
+                </div>
             </div>
 
             <button id="plcBtn" class="btn-industrial">
@@ -641,28 +652,75 @@ function mostrarChangelog(){
 
                 <p>
 
-                + Eduardo met my friends.<br>
-
-                + New memory unlocked.<br>
-
-                + Relationship continues running ❤️
+                <li>Eduardo met my friends.</li>
+                <li>New memory unlocked.</li>
+                <li>Relationship continues running ❤️</li>
 
                 </p>
 
             </div>
 
             <br>
+            <div class="event">
 
-            <div class="event status">
+                <span>Version 4.0 · 01 September 2026</span>
 
-                <span>Version 4.0</span>
+                <h3>[RELEASED]</h3>
 
-                <h3>[PENDING]</h3>
-                <p>01 Septiembre 2026</p>
+                <p><strong>Status:</strong> Released ✅</p>
 
-                <p>Waiting for next adventure...</p>
+                <br>
+
+                <h3>❤️ New Memory</h3>
+
+                <p>
+                En este mesesito pasaron varias cosas bellas como:<br>
+                <li>Viajaste a ver a tu fam y supieron de mi.❤️</li><br>
+                <li>Me regalaste floresitas de sorpresa. +1,000 de aura como dice la chaviza jajaja❤️</li><br>
+                <li>Fuimos a la primera reunión con mi fam.❤️</li><br>
+                <li>Encontramos dos esferas del dragón.</li>
+                </p>
+
+                <br>
+
+                <h3>☕ Favorite Moments</h3>
+
+                <p>
+                En esta ocasión todos los momentos fueron especiales, el que pensaras en que a mi me gustan mucho las florecitas y me las regalaras me hizo sentir especial.
+                Que tu fam supiera de mi, aunque te falto un pequeño detalle jajaja, pero lo importante es que ya saben de mi y eso me agrada mucho.
+                Fue divertido ir a la reunión con mi fam, me sentí muy agustito y creo que la pasamos bien aunque casi nos cae un rayo.
+                Y por ultimo, encontrar las esferas del dragón jaja me hizo muy feliz verte feliz en esta actividad que nos gusta a los dos. Niño de 339 meses y niña de 321 meses buscando las esferas del dragon.❤️
+                </p>
+
+                <br>
+
+                <div class="favorite-gallery">
+
+                    <img src="img/floresSorpresa.jpeg" class="memory-photo">
+
+                    <img src="img/primeraReunionFam.jpeg" class="memory-photo">
+
+                    <img src="img/busquedaEsferas.jpeg" class="memory-photo">
+
+                </div>
+
+                <br><br>
+
+                <h3>Release Notes</h3>
+
+                <p>
+                <li>Family Integration completed ❤️</li>
+                <li>Surprise flowers received 🌸 +1000 aura</li>
+                <li>Dragon Balls Mission completed 🔮</li>
+                <li>First family meeting unlocked ❤️</li>
+                <li>New adventures added to Project Together</li>
+                <li>⚠️ Warning: Almost struck by lightning 😅</li>
+
+                </p>
 
             </div>
+
+            <br>
 
             <div class="event status">
 
