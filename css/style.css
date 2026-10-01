@@ -779,3 +779,12 @@ min-height:420px;
 
     border-radius: 12px;
 }
+
+.favorite-gallery .memory-video{
+    width: 30%;
+    min-width: 220px;
+    max-width: 350px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}

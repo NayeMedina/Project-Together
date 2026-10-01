@@ -262,8 +262,20 @@ function mostrarTimeline(){
                     </p>
 
                 </div>
-            </div>
+                </div>
+                <div class="event">
 
+                    <span>01 Octubre</span>
+                    <h3>[UPDATE]</h3>
+
+                    <h3>Version 5.0</h3>
+
+                    <p>
+                        Five months completed ❤️
+                    </p>
+
+                </div>
+        
             <button id="plcBtn" class="btn-industrial">
 
                 OPEN PLC CONTROLER →
@@ -722,16 +734,82 @@ function mostrarChangelog(){
 
             <br>
 
-            <div class="event status">
+             <br>
+            <div class="event">
 
-                <span>Version 5.0</span>
+                <span>Version 5.0 · 01 October 2026</span>
 
-                <h3>[PENDING]</h3>
-                <p>01 Octubre 2026</p>
+                <h3>[RELEASED]</h3>
 
-                <p>Waiting for new memories...</p>
+                <p><strong>Status:</strong> Released ✅</p>
+
+                <br>
+
+                <h3>❤️ New Memory</h3>
+
+                <p>
+                Fue un mesesito productivo mi amorcito, hicimos:<br>
+                <li>Fuimos al cumpleaños de Gera</li><br>
+                <li>Grandes fotos de los 80´s</li><br>
+                <li>Fuimos a la fiestita de mi colonia, comimos rico</li><br>
+                <li>Comimos pozole.</li>
+                <li>Me hiciste un video romantico jaja.</li>
+                <li>Me regalaste flores amarillas, Lilys, mis favoritas.</li>
+                <li>Y muchas otras saliditas a buscar cosos.</li>
+                <li>Te estoy preparando una sorpresa, ya quiero ver tu reaccion.❤️</li>
+                </p>
+
+                <br>
+
+                <h3>☕ Favorite Moments</h3>
+
+                <p>
+                Ame mucho verte cantar y ser maestro de ceremonias en el cumpleaños de Gera, las fiestitas contigo siempre son divertidas. Tambien nuestra fotito de los 80´s 
+                tenemos estilo mi amorcito jaja. Experimentaste por primera vez la fiesta de mi colonia, tal vez nos falto subir a los jueguitos pero comimos muy rico.
+                Mi parte fav de este mes fue cuando me acompañaste en un dia muy importante para mi, te agradezco que fueras conmigo a misa y a comer con mi fam,
+                el que estuvieras presente me hizo sentir acompañada y feliz entre la nostalgia del día.
+                El video jajaja, tu novio es ingeniero?, pues... jaja, amo esos detalles mi amorcito.
+                Gracias por las florecitas amarillas, que bello es que no dejes que sea espectadora, me encanta que me hagas sentir especial, aprecio mucho el esfuerzo mi amor
+                porque aunque no tuvieras claro el porque se hace aun asi lo hiciste jaja.
+                Para este punto ya viste la sorpresa que te hice, me falto tomarte fotito jeje pero me alegra que te hayan gustado tus carritos, con amor siempre,
+                mientras yo exista tu jamas seras espectador, siempre seras protagonista de mi vida y de mis detalles, te amo mucho mi amorcito, gracias por un mes mas.❤️
+                </p>
+
+                <br>
+
+                <div class="favorite-gallery">
+                    <video class="memory-video" controls>
+                    <source src="img/karaokeconGera.mp4" type="video/mp4">
+                    </video>
+                    <img src="img/cumpdeGera.jpeg" class="memory-photo">
+                    <img src="img/80´s.jpeg" class="memory-photo">
+                    <img src="img/fiestadeColonia.jpeg" class="memory-photo">
+                    <img src="img/fiestaMexicana.jpeg" class="memory-photo">
+                    <video class="memory-video" controls>
+                    <source src="img/videoRomantico.mp4" type="video/mp4">
+                    </video>
+                    <img src="img/floresAmarillas.jpeg" class="memory-photo">
+
+                </div>
+
+                <br><br>
+
+                <h3>Release Notes</h3>
+
+                <p>
+                <li>80s Photo Session unlocked 📸</li>
+                <li>Gera's Birthday Event completed 🎂</li>
+                <li>First Neighborhood Fair experience unlocked 🎡</li>
+                <li>Pozole Event completed</li>
+                <li>Romantic Video successfully delivered ❤️</li>
+                <li>Yellow Lilies added to the flower collection 🌼</li>
+                <li>New adventures and spontaneous outings added ✨</li>
+                <li>Secret Surprise successfully delivered 🎁❤️</li>
+                </p>
 
             </div>
+
+            <br>
 
             <div class="event status">
 
@@ -811,7 +889,7 @@ function mostrarChangelog(){
            <p class="end-text">
             CHANGELOG COMPLETE
             <br>
-             03 / 12 Versions Installed<br>
+             05 / 12 Versions Installed<br>
              Every month unlocks a new memory...
             </p>
 
