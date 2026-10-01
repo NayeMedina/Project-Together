@@ -779,7 +779,7 @@ function mostrarChangelog(){
 
                 <div class="favorite-gallery">
                     <video class="memory-video" controls>
-                    <source src="img/karaokeconGera.mp4" type="video/mp4">
+                    <source src="img/karaokeConGera.mp4" type="video/mp4">
                     </video>
                     <img src="img/cumpdeGera.jpeg" class="memory-photo">
                     <img src="img/80´s.jpeg" class="memory-photo">
