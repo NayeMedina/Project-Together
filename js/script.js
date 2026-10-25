@@ -275,6 +275,18 @@ function mostrarTimeline(){
                     </p>
 
                 </div>
+                <div class="event">
+
+                    <span>01 November</span>
+                    <h3>[UPDATE]</h3>
+
+                    <h3>Version 6.0</h3>
+
+                    <p>
+                        Six months completed ❤️
+                    </p>
+
+                </div>
         
             <button id="plcBtn" class="btn-industrial">
 
@@ -810,17 +822,79 @@ function mostrarChangelog(){
             </div>
 
             <br>
+            <div class="event">
 
-            <div class="event status">
+                <span>Version 6.0 · 01 November 2026</span>
 
-                <span>Version 6.0</span>
+                <h3>[RELEASED]</h3>
 
-                <h3>[PENDING]</h3>
-                <p>01 Noviembre 2026</p>
+                <p><strong>Status:</strong> Released ✅</p>
 
-                <p>Memory slot available...</p>
+                <br>
+
+                <h3>❤️ New Memory</h3>
+
+                <p>
+                Memories: <br>
+                <li>Tuvimos la pequeña cena romantica</li><br>
+                <li>Me cortaste el felco</li><br>
+                <li>Fuimos a la fiesta de titulación de Glo</li><br>
+                <liComimos chilaquiles rellenos con mi fam</li>
+                <li>Y muchas cosas mas de las que no tomamos evidencia jaja</li>
+                <li>Intentamos buscar un disfraz y fracasamos en el intento jaja</li>
+                <li>Nos falta la fiesta de J¿Hallowen y celebración del fercho</li>
+                <li>Prometo añadirlos despues.❤️</li>
+                </p>
+
+                <br>
+
+                <h3>☕ Favorite Moments</h3>
+
+                <p>
+                Hola amorcito, este mes ha sido un poco diferente porque hemos vivido cambios, me mude a los Guanajuatos y tu pronto estarás en la misma situación,
+                esta vez voy a escribir un poco como si fuera un diario jaja, bueno creo que siempre lo hago pero esta vez es más especial porque quiero decirte que 
+                estoy orgullosa de ti por el paso que diste, que se que sera para bien, debo decir que me emociona verte crecer, quiero ser parte de esos procesos siempre,
+                tambien se que seran muchos para ambos y con un poco de dificultad, puede ser, pero quiero que sepas que estaré ahi siempre para apoyarte.❤️
+                ¿Ya mencioné que me gusta mucho oirte cantar?, tambien amo grabarte mientras lo haces y tomar fotitos cuando estas distraído, deseo que podamos
+                seguir compartiendo karaokes y fiestitas juntos, gracias por ser mi acompañante siempre. Nuestra cenita de aniversary que parecia más altar de muertos segun
+                la encuesta jajaja, ame los adornos, el acomodo pero amo todo mientras se trate de ti, de estar contigo. Amorcito me cortaste el cabello, grandes dones descubiertos.
+                Pido perdón porque esta vez estará un poco incompleta la actualización pero prometo que añadire lo que falta.
+                Feliz 6th month mi vida.❤️
+
+                </p>
+
+                <br>
+
+                <div class="favorite-gallery">
+                    <video class="memory-video" controls>
+                    <source src="img/karaokeGlo.mp4" type="video/mp4">
+                    </video>
+                    <img src="img/fiestaGlo.jpeg" class="memory-photo">
+                    <img src="img/desayunoChilaquiles.jpeg" class="memory-photo">
+                    <img src="img/altardemuertos.jpeg" class="memory-photo">
+                    <video class="memory-video" controls>
+                    <source src="img/corteCabello.mp4" type="video/mp4">
+                    </video>
+
+                </div>
+                <br>
+
+                <br><br>
+                <h3>Release Notes</h3>
+
+                <p>
+                <li>Six-month anniversary unlocked</li>
+                    <li>Romantic dinner completed</li>
+                    <li>New haircut skill discovered</li>
+                    <li>Graduation celebration attended</li>
+                    <li>Family breakfast completed</li>
+                    <li>Karaoke memories saved</li>
+                    <li>New life chapter: loading...</li>
+                    <li>More memories pending documentation</li>
+                </p>
 
             </div>
+            <br>
             <div class="event status">
 
                 <span>Version 7.0</span>
@@ -889,7 +963,7 @@ function mostrarChangelog(){
            <p class="end-text">
             CHANGELOG COMPLETE
             <br>
-             05 / 12 Versions Installed<br>
+             06 / 12 Versions Installed<br>
              Every month unlocks a new memory...
             </p>
 
