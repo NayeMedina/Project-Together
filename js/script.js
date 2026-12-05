@@ -287,6 +287,18 @@ function mostrarTimeline(){
                     </p>
 
                 </div>
+                <div class="event">
+
+                    <span>01 December</span>
+                    <h3>[UPDATE]</h3>
+
+                    <h3>Version 7.0</h3>
+
+                    <p>
+                        Seven months completed ❤️
+                    </p>
+
+                </div>
         
             <button id="plcBtn" class="btn-industrial">
 
@@ -895,16 +907,83 @@ function mostrarChangelog(){
 
             </div>
             <br>
-            <div class="event status">
+            
+            <br>
+            <div class="event">
 
-                <span>Version 7.0</span>
+                <span>Version 7.0 · 01 December 2026</span>
 
-                <h3>[PENDING]</h3>
-                <p>01 Diciembre 2026</p>
+                <h3>[RELEASED]</h3>
 
-                <p>Preparing new chapter...</p>
+                <p><strong>Status:</strong> Released ✅</p>
+
+                <br>
+
+                <h3>❤️ New Memory</h3>
+
+                <p>
+                Memories: <br>
+                <li>31/01 en Gto con amigos</li><br>
+                <li>Fuimos a la plaza y nos tomamos fotitos en elarbolito </li><br>
+                <li>Fuimos a la fiestita de Danna</li><br>
+                <li>Fuimos a la fiestita de Axel (aunque creo que aqui no tomamos fotitos jeje)</li>
+                <li>Y mi fav. festejamos mi cumpleaños juntos❤️ </li>
+                <li>Tuvimos salida de noche para celebrar tambien </li>
+                <li>Al dia siguiente fuimos a almorzar, comimos heladito y volvimos a subir al pipila </li>
+                </p>
+
+                <br>
+                <h3>☕ Favorite Moments</h3>
+                <p>
+                Amorcito este mes fue muy especial, bueno creo que siempre digo eso jaja pero es real, cada mes contigo es especial,
+                pero tu sabes que este es mi fav porque es mi cump, agradezco de todo corazón que estuvieras presente, otra primera vez
+                para mi el celebrar de esta forma mi cump, gracias por ayudarme en las decoraciones, por tus regalitos preciosos que me encantaron,
+                por tu compañia, por tus abrazos, por tus besitos, por tu amor y por hacerme sentir especial este dia y todos.
+                Este mesesito fue un poco mucho de drama para mi y tambien agradezco que siempre escuches y me animes en esos momentos, lo guardo en
+                mi corazoncito my love, gracias infinitas.
+                Me encantan los nuevos recuerdos que estamos creando en mi ciudad fav, bueno hasta el momento es mi fav jaja.
+                Te dejo aqui mis fotos tuyas favoritas, eres el mas guapo mi amorcito, me gustas muuuuucho muchoooooo de verdad. 
+                Amo los momentos a solas y los compartidos con amigos y mi fam, gracias por ser parte mi vida.
+                Otro mes de aventuras y recuerdos que se van sumando a nuestra historia.
+                Te amoooooooo en demasía.❤️
+
+                </p>
+
+                <br>
+                <div class="favorite-gallery">
+                    <img src="img/fotofav31.jpeg" class="memory-photo horizontal">
+                    <img src="img/dormidos.jpeg" class="memory-photo horizontal">
+                    <img src="img/fotodiademuertos1.jpeg" class="memory-photo">
+                    <img src="img/fotodiademuertos2.jpeg" class="memory-photo">
+                    <img src="img/comiendoboneless.jpeg" class="memory-photo">
+                    <img src="img/fotofavarbolito.jpeg" class="memory-photo">
+                    <img src="img/cumpledanna.jpeg" class="memory-photo horizontal">
+                    <img src="img/fotofavdecump.jpeg" class="memory-photo">
+                    <img src="img/cumpdenoche.jpeg" class="memory-photo">
+                    <img src="img/fotofavdenoche.jpeg" class="memory-photo">
+                    <img src="img/heladito.jpeg" class="memory-photo">
+                    <img src="img/fotoengelato.jpeg" class="memory-photo">
+                </div>
+                <br>
+
+                <br><br>
+                <h3>Release Notes</h3>
+                <p>
+                <li>Six-month anniversary unlocked</li>
+                    <li>Guanajuato Friends Trip completed 🏙️</li>
+                    <li>Christmas Tree Photo Session unlocked 🎄📸</li>
+                    <li>Danna's Birthday Event attended 🎉</li>
+                    <li>Axel's Birthday Event attended 🎂</li>
+                    <li>Nayeli's Birthday Celebration unlocked 🎁❤️</li>
+                    <li>Birthday Night Party completed 🥳</li>
+                    <li>Post-Birthday Ice Cream Mission completed 🍦</li>
+                    <li>El Pípila Summit conquered again ⛰️</li>
+                    <li>New memories added to Project Together ❤️</li>
+                </p>
 
             </div>
+            <br>
+
             <div class="event status">
 
                 <span>Version 8.0</span>
@@ -963,7 +1042,7 @@ function mostrarChangelog(){
            <p class="end-text">
             CHANGELOG COMPLETE
             <br>
-             06 / 12 Versions Installed<br>
+             07 / 12 Versions Installed<br>
              Every month unlocks a new memory...
             </p>
 
